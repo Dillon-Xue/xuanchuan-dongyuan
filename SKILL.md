@@ -1,6 +1,13 @@
 ---
 name: xuanchuan-dongyuan
+slug: xuanchuan-dongyuan
+version: 1.0.0
+displayName: 动员扩音器·说服引擎
 description: 需要说服一群人、推动一个观念或行动，却总说了没人听、听了不动时，提供有的放矢（先弄清对象）、对症下药、树立典型、用群众语言的动员方法。
+summary: 说了没人听、听了不动？先弄清对象再对症下药，用典型和群众语言把人真正动员起来。
+tags: [宣传, 动员, 说服, 有的放矢, 对症下药, 树立典型, 群众语言, 感召, 号召, 传播, 改变行为, 感染力, 叙事]
+homepage: https://github.com/Dillon-Xue/xuanchuan-dongyuan
+license: MIT
 ---
 
 # 有的放矢的宣传动员
